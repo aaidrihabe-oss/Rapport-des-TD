@@ -1,0 +1,78 @@
+Introduction
+
+Ce projet a pour objectif d’implémenter différentes structures de données en langage C.
+Il permet de comprendre leur fonctionnement ainsi que d’analyser leur complexité.
+
+⸻
+
+TD1 : Structures
+
+Dans cette partie, nous avons défini deux structures principales :
+
+* Point : pour représenter des coordonnées (x, y)
+* Heure : pour représenter le temps (heures, minutes, secondes)
+
+Nous avons implémenté :
+
+* le calcul de la distance d’un point par rapport à l’origine
+* la conversion d’une heure en secondes
+* la conversion des secondes en format heure
+
+Complexité : O(1)
+
+⸻
+
+TD2 : Complexité et récursivité
+
+Dans cette partie, nous avons travaillé sur :
+
+* la recherche de l’indice du minimum dans un tableau
+* la fonction récursive puissance
+* la méthode d’exponentiation rapide
+
+Analyse de complexité :
+
+* méthode simple : O(n)
+* méthode rapide : O(log n)
+
+Cela montre l’importance d’optimiser les algorithmes.
+
+⸻
+
+TD3 : Listes, piles et files
+
+Nous avons implémenté une liste chaînée avec :
+
+* insertion en tête
+* recherche d’un élément
+
+Nous avons également étudié les structures :
+
+* pile (LIFO)
+* file (FIFO)
+
+Complexité :
+
+* insertion : O(1)
+* recherche : O(n)
+
+⸻
+
+TD4 : Arbres binaires de recherche
+
+Dans cette partie, nous avons implémenté un arbre binaire de recherche (ABR) avec :
+
+* insertion d’un élément
+* parcours infixe (affichage trié)
+
+Complexité :
+
+* cas moyen : O(log n)
+* pire cas : O(n)
+
+⸻
+
+Conclusion
+
+Ce projet nous a permis de comprendre les structures de données fondamentales en langage C.
+Nous avons appris à analyser la complexité des algorithmes et à optimiser certaines opérations.
